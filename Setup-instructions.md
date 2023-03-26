@@ -34,7 +34,7 @@ Here you can copy a file (for example the downloaded application, `{file}`) to a
 
 ![CustomSetupInstructionDialog](https://user-images.githubusercontent.com/6037167/227750235-06f7ba9a-79d1-4eea-8e23-d508a55db134.jpg)
 
-This dialog allows you to specify a custom command to run. Please refer to the [[Commands]|Commands and Scripting] section for further details. Basically, you can perform more complex actions with this option.
+This dialog allows you to specify a custom command to run. Please refer to the [[Commands|Commands and Scripting]] section for further details. Basically, you can perform more complex actions with this option.
 
 # Installer Types
 
