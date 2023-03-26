@@ -43,7 +43,7 @@ Now we only have to define where to get `{version}` from. To do this, click on t
 Press Enter or click the `+`-Button. Enter `version` (without quotes) as `name`. For `Contents of URL` enter https://www.mozilla.org/en-US/firefox/all/. Click `Load`. In the field below, enter `German` and click `Find`. Scroll a bit down if necessary, until you see 
 
 ```
-&lt;td class=&quot;curVersion&quot; &gt;111.0.1&lt;/td&gt;
+<td class="curVersion" >111.0.1</td>
 ```
 
 This seems like a nice portion of the site to extract the latest version number from. Select the text before 111.0.1 and click `Use selection as start`, then select the text after 111.0.1 and click `Use selection as end`. Now `111.0.1` should be highlighted, as well as the text before and behind the version in a different colour.
