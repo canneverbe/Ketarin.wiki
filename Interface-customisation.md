@@ -17,7 +17,7 @@ The main application list has several columns, some of them are optional and can
   * **Updated**: Application finished with update checking, update downloaded.
   * **Failed**: Application update failed. The error will be shown at the end of the updating process. See `View` → `Show Log` for details and also check [[Troubleshooting_downloads|troubleshooting downloads]].
 
-`Custom columns`: Allows you to display a custom value in the list. Use `Add` in the `Custom columns` section to create a new column with its own `Name` and `Value` options. The `Name` should be simple text, and the `Value` should be a variable or function. Typically, you'd want to display a variable here, either a custom variable or a [[Special_variables|special variable]]. See also: [[Functions|Functions]].
+`Custom columns`: Allows you to display a custom value in the list. Use `Add` in the `Custom columns` section to create a new column with its own `Name` and `Value` options. The `Name` should be simple text, and the `Value` should be a variable or function. Typically, you'd want to display a variable here, either a custom variable or a [[Special variables]]. See also: [[Functions|Functions]].
 
 For example, you could define a `{version}` variable for all applications, and display it in this column. Or you could display the file size using `{filesize:formatfilesize}` as value. Or you could display the `Notes` field using `{property:UserNotes}` as value. 
 
