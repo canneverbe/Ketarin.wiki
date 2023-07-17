@@ -18,8 +18,8 @@ When trying to download files with Ketarin instead with your browser, you may en
   * The file you're downloading is, in fact, not binary (such as a PowerShell script or text file).
 * **Solutions:**
   * Verify that the file you are trying to download still exists.
-  * **Referer:** Try setting `Spoof HTTP referer` to an URL of the website you are downloading from, possibly the page which lists the available downloads is required. If you can only download the file when clicking the download link on the website, and a direct access is never possible, it is likely that referers are being checked.
-  * **User-agent:** Try setting the application specific `user agent` to a [commonly used user agent](https://explore.whatismybrowser.com/useragents/explore/) or to something completely random.
+  * **Referer:** Try setting `Advanced` → `Spoof HTTP referer` to an URL of the website you are downloading from, possibly the page which lists the available downloads is required. If you can only download the file when clicking the download link on the website, and direct access is never possible, it is likely that referers are being checked.
+  * **User-agent:** Try setting the application specific `user agent` (`Advanced` → `User agent`) to a [commonly used user agent](https://explore.whatismybrowser.com/useragents/explore/) or to something completely random.
   * **Cookies:** If you need to add cookies, use the [[HTTPX protocol]]. You can be quite sure that cookies are being used if you can access the download URL directly in your web browser after having visited the website that contains the download link once.
   * If the file you're trying to download is actually a text file then you'll need to disable the warning at `File` → `Settings` → `General` → `Avoid downloading non-binary files (potential error pages)` in order to download the file anyway.
 
@@ -65,7 +65,7 @@ When trying to download files with Ketarin instead with your browser, you may en
   * **Protocol filters:** If you are behind a proxy that prevents the protocol you are using (for example, ftp) then you will need to disconnect from that proxy.
   * **Cookies:** If you need to add cookies, use the [[HTTPX protocol]]. You can be quite sure that cookies are being used if you can access the download URL directly in your web browser after having visited the website that contains the download link once.
   * **Referer:** Try setting `Spoof HTTP referer` to a URL of the website you are downloading from, possibly the page which lists the available downloads is required.
-  * **User-agent:** Try setting the application specific `user agent` to a [commonly used user agent](https://explore.whatismybrowser.com/useragents/explore/) or to something completely random.
+  * **User-agent:** Try setting the application specific `user agent` (`Advanced` → `User agent`) to a [commonly used user agent](https://explore.whatismybrowser.com/useragents/explore/) or to something completely random.
   * **Other technical measures:** Many sites today now use technical measures to prevent automation. Use [Kuppet](https://ketarin.org/forum/topic/4381-kuppet-javascript-rendered-pages-for-ketarin/) to get around most technical limitations.
 
 ## Error: 503 Server Unavailable
@@ -82,6 +82,20 @@ When trying to download files with Ketarin instead with your browser, you may en
   * The file was deleted/renamed/moved on the server and your download link no longer corresponds to an actual file.
 * **Solutions:**
   * Find the new download link and enter it into Ketarin.
+
+## No Error: Ketarin Appears Unresponsive When Processing an App
+
+* **Reasons:**
+  * Target website is broken or content isn't loading correctly.
+  * Target website is using methods to prevent automation: blocking the **user-agent**, blocking your IP, very slow response, CAPTCHA or interstitial.
+  * Defective app profile: parsing for a dependent variable is broken, target drive doesn't exist, target drive isn't writeable.
+* **Solutions:**
+  * Review the log! (`View` → `Show log` or `CTRL+L`)  Sometimes the log can be quite useful to see at exactly what step of the download is failing: for example, the URL may be missing a slash `/` after the domain (like `example.compath`) or the protocol is invalid (`htp://` or `://`).
+  * Test the target website in a normal browser and see if it responds the way you expect.
+  * Try a different user-agent (`Advanced` → `User agent`) - start with either `Mozilla/5.0` or a [commonly used user agent](https://explore.whatismybrowser.com/useragents/explore/) or to something completely random.
+  * Try adding a referrer URL (`Advanced` → `Spoof HTTP referrer`). Start with the exact page you are parsing the download from and if that doesn't work try the folder or homepage of the target website.
+  * Try adding [Kuppet](https://ketarin.org/forum/topic/4381-kuppet-javascript-rendered-pages-for-ketarin/) to your process for this app.
+  * Ask in the [forum](https://ketarin.org/forum/).
 
 ## Other issues
 * Ketarin does not reliably determine if there are updates for an application. This may happen if the webserver submits incorrect "last modified" information and also does not reveal the expected file size. In this case, use `Use the following variable as indicator for changes` to let a variable (for example, a **version** number) decide whether or not an update needs to be downloaded.
