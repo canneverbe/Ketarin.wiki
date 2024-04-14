@@ -42,7 +42,7 @@ The following variables can be used in two ways:
 | `{yy}` or `{f:yy}` | Year, 2 digits  | 06 | 1.1 |
 | `{yyyy}` or `{f:yyyy}` | Year  | 2006 | 1.1 |
 | `{zz}` or `{f:zz}` | Timezone offset, 2 digits | -05  | 1.1 |
-| `{zzz}` or `{f:zzz}` | Timezone offset, 2 digits | -05:00  | 1.1 |
+| `{zzz}` or `{f:zzz}` | Timezone offset, 2-digit hour and minute | -05:00  | 1.1 |
 
 
 ![Info](https://user-images.githubusercontent.com/6037167/227745681-58aea9ca-ce39-43e5-9c94-2b20937f143c.png) **Note:** These variables can not be combined into a single value. `{f:yyyy-MM-dd}` **is wrong** and will **not** extract the file date formatted like "2006-10-15"; `{f:yyyy}-{f:MM}-{f:dd}` should be used for this instead.
