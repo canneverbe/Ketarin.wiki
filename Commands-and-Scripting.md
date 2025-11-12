@@ -24,11 +24,11 @@ In the settings of Ketarin you can define a command that is executed after all a
 
 The commands that can be entered are executed in the following order:
 
-1. Default `pre-update command` in settings
-1. Application specific `pre-update command`
+1. Default `before-updating command` in settings
+1. Application specific `before-updating command`
 1. Download of update
-1. Default `post-update command` in settings
-1. Application specific `post-update command`
+1. Default `after-updating command` in settings
+1. Application specific `after-updating command`
 1. Command to execute `after updating all applications`
 
 If the update fails then the `When application update fails` command (in settings) will be executed instead of any post-update commands.
